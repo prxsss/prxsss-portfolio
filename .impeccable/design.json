@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-10T00:00:00+07:00",
+  "title": "Design System: prxsss-portfolio",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Clean Page White",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0 255)",
+          "oklch(0.27 0 255)",
+          "oklch(0.39 0 255)",
+          "oklch(0.51 0 255)",
+          "oklch(0.63 0 255)",
+          "oklch(0.75 0 255)",
+          "oklch(0.87 0 255)",
+          "oklch(1 0 255)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Cool Porcelain Surface",
+        "canonical": "oklch(0.98 0.008 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.008 255)",
+          "oklch(0.27 0.008 255)",
+          "oklch(0.39 0.008 255)",
+          "oklch(0.51 0.008 255)",
+          "oklch(0.63 0.008 255)",
+          "oklch(0.75 0.008 255)",
+          "oklch(0.87 0.008 255)",
+          "oklch(0.98 0.008 255)"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Repository Violet",
+        "canonical": "oklch(0.52 0.17 260)",
+        "tonalRamp": [
+          "oklch(0.15 0.17 260)",
+          "oklch(0.26 0.17 260)",
+          "oklch(0.37 0.17 260)",
+          "oklch(0.48 0.17 260)",
+          "oklch(0.59 0.17 260)",
+          "oklch(0.7 0.17 260)",
+          "oklch(0.82 0.17 260)",
+          "oklch(0.94 0.17 260)"
+        ]
+      },
+      "primary-soft": {
+        "role": "primary",
+        "displayName": "Soft Review Violet",
+        "canonical": "oklch(0.955 0.03 258)",
+        "tonalRamp": [
+          "oklch(0.15 0.03 258)",
+          "oklch(0.27 0.03 258)",
+          "oklch(0.39 0.03 258)",
+          "oklch(0.51 0.03 258)",
+          "oklch(0.63 0.03 258)",
+          "oklch(0.75 0.03 258)",
+          "oklch(0.86 0.03 258)",
+          "oklch(0.955 0.03 258)"
+        ]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Active Link Violet",
+        "canonical": "oklch(0.575 0.18 258)",
+        "tonalRamp": [
+          "oklch(0.15 0.18 258)",
+          "oklch(0.26 0.18 258)",
+          "oklch(0.37 0.18 258)",
+          "oklch(0.48 0.18 258)",
+          "oklch(0.59 0.18 258)",
+          "oklch(0.7 0.18 258)",
+          "oklch(0.82 0.18 258)",
+          "oklch(0.94 0.18 258)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Deep Ink",
+        "canonical": "oklch(0.18 0.035 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.035 255)",
+          "oklch(0.27 0.035 255)",
+          "oklch(0.39 0.035 255)",
+          "oklch(0.51 0.035 255)",
+          "oklch(0.63 0.035 255)",
+          "oklch(0.75 0.035 255)",
+          "oklch(0.87 0.035 255)",
+          "oklch(0.95 0.035 255)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Measured Slate",
+        "canonical": "oklch(0.47 0.04 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.04 255)",
+          "oklch(0.26 0.04 255)",
+          "oklch(0.37 0.04 255)",
+          "oklch(0.48 0.04 255)",
+          "oklch(0.59 0.04 255)",
+          "oklch(0.7 0.04 255)",
+          "oklch(0.82 0.04 255)",
+          "oklch(0.94 0.04 255)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Cool Hairline",
+        "canonical": "oklch(0.9 0.02 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.02 255)",
+          "oklch(0.27 0.02 255)",
+          "oklch(0.39 0.02 255)",
+          "oklch(0.51 0.02 255)",
+          "oklch(0.63 0.02 255)",
+          "oklch(0.75 0.02 255)",
+          "oklch(0.87 0.02 255)",
+          "oklch(0.95 0.02 255)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Focus Violet",
+        "canonical": "oklch(0.62 0.18 258)",
+        "tonalRamp": [
+          "oklch(0.15 0.18 258)",
+          "oklch(0.26 0.18 258)",
+          "oklch(0.37 0.18 258)",
+          "oklch(0.48 0.18 258)",
+          "oklch(0.59 0.18 258)",
+          "oklch(0.7 0.18 258)",
+          "oklch(0.82 0.18 258)",
+          "oklch(0.94 0.18 258)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Profile name and strongest identity text only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles and bento headline copy."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project names, timeline roles, stack group names, and card-level headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default readable copy under 72ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Chips, badges, metadata, dates, nav affordances, and action labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "soft-nav-shadow",
+        "value": "0 6px 8px oklch(0.18 0.035 255 / 0.06)",
+        "purpose": "Low ambient shadow for rare floating elements."
+      },
+      {
+        "name": "fixed-nav-shadow",
+        "value": "0 8px 18px oklch(0.18 0.035 255 / 0.14)",
+        "purpose": "Separates the fixed section navigation from the top wash."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-transition",
+        "value": "160ms ease",
+        "purpose": "Button, social link, and nav state changes."
+      },
+      {
+        "name": "card-lift",
+        "value": "180ms ease",
+        "purpose": "Small card translate and border-color feedback."
+      },
+      {
+        "name": "page-enter",
+        "value": "520ms ease",
+        "purpose": "Initial opacity and 10px vertical entrance for major regions."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "1ms",
+        "purpose": "Reduced-motion override for animation and transition durations."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet-stack",
+        "value": "880px"
+      },
+      {
+        "name": "mobile-compact",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary contact action for the sticky profile panel.",
+      "html": "<a class=\"ds-button ds-button-primary\" href=\"#\">Let's Talk</a>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.5rem; border-radius: 8px; padding: 0.55rem 0.8rem; font-family: Aptos, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.82rem; font-weight: 750; line-height: 1.2; text-decoration: none; transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease; } .ds-button-primary { border: 1px solid transparent; background: var(--color-primary, oklch(0.52 0.17 260)); color: white; } .ds-button-primary:hover { border-color: var(--color-primary, oklch(0.52 0.17 260)); } .ds-button-primary:focus-visible { outline: 3px solid var(--color-focus, oklch(0.62 0.18 258)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet secondary action for resume downloads and adjacent actions.",
+      "html": "<a class=\"ds-button ds-button-secondary\" href=\"#\">Resume</a>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.5rem; border-radius: 8px; padding: 0.55rem 0.8rem; font-family: Aptos, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.82rem; font-weight: 750; line-height: 1.2; text-decoration: none; transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease; } .ds-button-secondary { border: 1px solid var(--color-border, oklch(0.9 0.02 255)); background: var(--color-bg, oklch(1 0 0)); color: var(--color-text, oklch(0.18 0.035 255)); } .ds-button-secondary:hover { border-color: var(--color-primary, oklch(0.52 0.17 260)); } .ds-button-secondary:focus-visible { outline: 3px solid var(--color-focus, oklch(0.62 0.18 258)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Neutral Skill Chip",
+      "kind": "chip",
+      "refersTo": "chip-neutral",
+      "description": "Technology badge with neutral surface and compact icon spacing.",
+      "html": "<span class=\"ds-skill-chip\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" /></svg><span>TypeScript</span></span>",
+      "css": ".ds-skill-chip { display: inline-flex; align-items: center; gap: 0.42rem; min-height: 1.75rem; border: 1px solid var(--color-border, oklch(0.9 0.02 255)); border-radius: 999px; padding: 0.25rem 0.65rem; background: var(--color-surface, oklch(0.98 0.008 255)); color: var(--color-text, oklch(0.18 0.035 255)); font-family: Aptos, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.82rem; font-weight: 650; line-height: 1.2; } .ds-skill-chip svg { width: 1rem; height: 1rem; flex: 0 0 auto; color: var(--color-primary, oklch(0.52 0.17 260)); }"
+    },
+    {
+      "name": "Project Category Chip",
+      "kind": "chip",
+      "refersTo": "chip-project",
+      "description": "Pinned to project cards as a violet proof marker.",
+      "html": "<span class=\"ds-project-chip\">Full-stack</span>",
+      "css": ".ds-project-chip { display: inline-flex; align-items: center; border: 1px solid oklch(0.86 0.035 258); border-radius: 999px; padding: 0.2rem 0.5rem; background: var(--color-primary-soft, oklch(0.955 0.03 258)); color: var(--color-primary, oklch(0.52 0.17 260)); font-family: Aptos, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.74rem; font-weight: 750; line-height: 1.1; }"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Dense proof card for project list rows.",
+      "html": "<a class=\"ds-project-card\" href=\"#\"><span class=\"ds-pin\" aria-hidden=\"true\"></span><div class=\"ds-project-body\"><div class=\"ds-project-header\"><h3>Inventory Management</h3><div class=\"ds-badges\"><span>Backend</span><span>Dashboard</span></div></div><p>Role, stack, and outcome summarized in two readable lines.</p></div></a>",
+      "css": ".ds-project-card { position: relative; display: block; min-width: 0; border: 1px solid var(--color-border, oklch(0.9 0.02 255)); border-radius: 8px; background: var(--color-bg, oklch(1 0 0)); color: inherit; text-decoration: none; transition: transform 180ms ease, border-color 180ms ease; } .ds-project-card:hover { transform: translateY(-2px); border-color: oklch(0.760 0.070 258); } .ds-project-body { display: grid; gap: 0.45rem; padding: 0.85rem 0.95rem; } .ds-project-header { display: flex; gap: 0.65rem; align-items: center; justify-content: space-between; min-width: 0; } .ds-project-header h3 { margin: 0; color: var(--color-text, oklch(0.18 0.035 255)); font-family: Aptos, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 1rem; line-height: 1.25; } .ds-project-card p { margin: 0; color: var(--color-muted, oklch(0.47 0.04 255)); font-family: Aptos, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.9rem; line-height: 1.45; } .ds-badges { display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: flex-end; } .ds-badges span { border: 1px solid oklch(0.86 0.035 258); border-radius: 999px; padding: 0.2rem 0.5rem; background: var(--color-primary-soft, oklch(0.955 0.03 258)); color: var(--color-primary, oklch(0.52 0.17 260)); font-size: 0.74rem; font-weight: 750; line-height: 1.1; } .ds-pin { position: absolute; left: -1px; top: -1px; width: 2.35rem; height: 2.35rem; overflow: hidden; border-top-left-radius: 8px; pointer-events: none; } .ds-pin::before { position: absolute; inset: 0; background: var(--color-primary, oklch(0.52 0.17 260)); clip-path: polygon(0 0, 100% 0, 0 100%); content: ''; }"
+    },
+    {
+      "name": "Floating Section Navigation",
+      "kind": "nav",
+      "refersTo": "section-navigation",
+      "description": "Fixed icon-only navigation for jumping between evidence sections.",
+      "html": "<nav class=\"ds-section-nav\" aria-label=\"Portfolio sections\"><a class=\"is-active\" href=\"#\" aria-label=\"Home\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-8.5Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" /></svg></a><a href=\"#\" aria-label=\"Projects\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 7h7l2 2h9v10H3V7Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" /></svg></a></nav>",
+      "css": ".ds-section-nav { display: flex; align-items: center; gap: 0.45rem; padding: 0.5rem; border: 1px solid oklch(0.86 0.02 255 / 0.8); border-radius: 999px; background: oklch(0.58 0.01 255 / 0.78); box-shadow: 0 8px 18px oklch(0.18 0.035 255 / 0.14); } .ds-section-nav a { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 999px; color: white; text-decoration: none; transition: transform 160ms ease, background 160ms ease, color 160ms ease; } .ds-section-nav a.is-active { background: oklch(0.62 0.22 275); } .ds-section-nav a:hover { transform: translateY(-1px); background: oklch(0.95 0.02 258 / 0.24); } .ds-section-nav svg { width: 1.45rem; height: 1.45rem; } .ds-section-nav a:focus-visible { outline: 3px solid var(--color-focus, oklch(0.62 0.18 258)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Timeline Item",
+      "kind": "custom",
+      "refersTo": "timeline",
+      "description": "Work-evidence row with rail, violet marker, and bordered content panel.",
+      "html": "<article class=\"ds-timeline-item\"><div class=\"ds-timeline-marker\" aria-hidden=\"true\"></div><div class=\"ds-timeline-content\"><div class=\"ds-timeline-head\"><div><h3>Full Stack Developer</h3><p>Company</p></div><span>2025</span></div><p class=\"ds-summary\">Built production features and documented outcomes.</p></div></article>",
+      "css": ".ds-timeline-item { position: relative; display: grid; grid-template-columns: 1.2rem 1fr; gap: 0.85rem; font-family: Aptos, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; } .ds-timeline-item::before { position: absolute; top: 1.35rem; bottom: -1rem; left: 0.45rem; width: 1px; background: var(--color-border, oklch(0.9 0.02 255)); content: ''; } .ds-timeline-marker { z-index: 1; width: 0.9rem; height: 0.9rem; margin-top: 0.25rem; border: 3px solid var(--color-bg, oklch(1 0 0)); border-radius: 50%; background: var(--color-primary, oklch(0.52 0.17 260)); outline: 1px solid var(--color-border, oklch(0.9 0.02 255)); } .ds-timeline-content { border: 1px solid var(--color-border, oklch(0.9 0.02 255)); border-radius: 8px; padding: 1rem; background: var(--color-bg, oklch(1 0 0)); } .ds-timeline-head { display: flex; justify-content: space-between; gap: 1rem; } .ds-timeline-content h3, .ds-timeline-content p { margin: 0; } .ds-timeline-content h3 { color: var(--color-text, oklch(0.18 0.035 255)); font-size: 1.02rem; } .ds-timeline-head p, .ds-timeline-head span, .ds-summary { color: var(--color-muted, oklch(0.47 0.04 255)); line-height: 1.55; } .ds-timeline-head span { flex: 0 0 auto; font-size: 0.86rem; font-weight: 750; } .ds-summary { margin-top: 0.75rem; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Technical Dossier",
+    "overview": "This portfolio is a prepared evidence packet, not a personal-brand spectacle. The first impression should be calm, exact, and scan-ready: a sticky identity panel on the left, a compact proof surface on the right, and enough polish to signal care without slowing evaluation.\n\nThe visual system is built from cool white surfaces, crisp borders, compact typography, and a restrained violet annotation color. It borrows the useful density of a GitHub profile, then gives it better rhythm, clearer hierarchy, and responsive spacing.\n\nIt explicitly rejects generic landing-page theatre: SaaS landing-page hero patterns, flashy gradients, hacker aesthetics, excessive glassmorphism, overdesigned agency styling, and low-density personal sites that hide proof of work behind slogans are prohibited.",
+    "keyCharacteristics": [
+      "Evidence stays close to the viewport: projects, experience, stack, education, certifications, and contact actions are immediately scannable.",
+      "White and cool porcelain surfaces carry the page; violet is used only to mark proof, state, action, and navigation.",
+      "Cards are flat, compact, and bordered. Interaction is a small lift plus border shift, not decorative shadow.",
+      "Type is one system sans stack with weight and scale doing the work.",
+      "Motion is short and functional, with reduced-motion support across transitions and page entrance animation."
+    ],
+    "rules": [
+      {
+        "name": "The Annotation Rule",
+        "body": "Violet marks action, status, navigation, and proof. Never spread it across large decorative backgrounds.",
+        "section": "colors"
+      },
+      {
+        "name": "The White Surface Rule",
+        "body": "If a section feels empty, improve density, grouping, or copy before adding more color.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Costume Rule",
+        "body": "Do not add monospace just to signal developer credibility. The project evidence already does that.",
+        "section": "typography"
+      },
+      {
+        "name": "The Compact Proof Rule",
+        "body": "Keep card and panel headings compact. Oversized hero type is forbidden unless the page is redesigned around a true hero.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Cards rest on one crisp border. Hover may lift by 2px and shift border color, but decorative card shadows are prohibited.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep proof before biography: projects, credentials, experience, stack, education, and contact actions should stay easy to scan.",
+      "Do use Repository Violet for active navigation, icons, category chips, pins, and primary actions only.",
+      "Do preserve 8px card geometry, 12px profile-panel geometry, and pill chips.",
+      "Do keep cards flat at rest with one crisp border and no decorative ambient shadow.",
+      "Do maintain visible keyboard focus with a 3px Focus Violet outline and 3px offset.",
+      "Do respect reduced motion by shortening animation and transition duration to 1ms.",
+      "Do keep mobile flow simple: profile first, then the evidence-rich content column."
+    ],
+    "donts": [
+      "Don't use SaaS landing-page hero patterns.",
+      "Don't use flashy gradients.",
+      "Don't use hacker aesthetics.",
+      "Don't use excessive glassmorphism.",
+      "Don't use overdesigned agency styling.",
+      "Don't use low-density personal website layouts that hide proof of work behind slogans.",
+      "Don't add repeated tiny uppercase tracked section eyebrows.",
+      "Don't use border-left or border-right accent stripes wider than 1px on cards, list items, callouts, or alerts.",
+      "Don't use gradient text.",
+      "Don't pair 1px bordered cards with soft shadows above 8px blur."
+    ]
+  }
+}
